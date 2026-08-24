@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+build/
+*.spec
+.write-test
+账本数据.json
+账本数据.json.bak
