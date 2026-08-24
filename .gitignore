@@ -5,3 +5,5 @@ build/
 .write-test
 账本数据.json
 账本数据.json.bak
+outputs/
+work/
